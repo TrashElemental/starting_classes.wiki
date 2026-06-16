@@ -1,6 +1,10 @@
 # Starting Classes
 This mod adds a new Starting Class system to the game inspired by the Soulsborne series, allowing players to start with a loadout of equipment from a list of selectable classes. This mod is meant to be highly data-driven, with modpack and datapack makers able to make their own classes.
 
+
+### Config
+This mod has a config option to set the health of any mobs you may start with as part of your starting class to a custom amount, and also to give them an infinite instance of the Regeneration I effect, if you'd like a trusty animal companion that will last throughout your game.
+
 ### Create Your Own Classes
 If you're a datapack or modpack maker, you can use this mod to create your own starting classes. Classes will need to be in starting_classes/classes. If you'd like to have a class only be available if a specific mod is loaded, you can add it to starting_classes/classes/compat/<that mod's id>, and it will then only load if the specified mod is also loaded.
 
