@@ -69,9 +69,9 @@ If you're a datapack or modpack maker, you can use this mod to create your own s
          {
          "type": "mob",                                                 <- You can also spawn mobs when a player chooses a class. If the mob is a TamableAnimal or AbstractHorse,
          "entityId": "minecraft:wolf",                                     it will automatically be tamed. Otherwise, the mob will be untamed.
-         "count": 1
-           }
-
+         "count": 1                                                        Mobs won't be automatically represented in the equipment list, so I'd
+           }                                                               recommend adding a spawn egg to the equipment list. Unfortunately, right now
+                                                                           I can't figure out a clean way to make choice mob entries, so they'll have to remain fixed/
 
          {
            "type": "mob",                                               <- Here's an example of how you'd spawn a mob with NBT, in this case a llama with a blue carpet,
