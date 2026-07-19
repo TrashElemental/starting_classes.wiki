@@ -1,6 +1,7 @@
 
 This mod adds a new Starting Class system to the game inspired by the Soulsborne series, allowing players to start with a loadout of equipment and potentially even starting pets from a list of selectable classes. This mod is meant to be highly data-driven, with modpack and datapack makers able to make their own classes.
 
+An in-game command, 'starting_classes_open_menu (player)' exists to allow manual (re)opening of the class menu.
 
 ### Config
 This mod has a config option to set the health of any mobs you may start with as part of your starting class to a custom amount, and also to give them an infinite instance of the Regeneration I effect, if you'd like a trusty animal companion that will last throughout your game.
@@ -73,7 +74,7 @@ If you're a datapack or modpack maker, you can use this mod to create your own s
          "entityId": "minecraft:wolf",                                     it will automatically be tamed. Otherwise, the mob will be untamed.
          "count": 1                                                        Mobs won't be automatically represented in the equipment list, so I'd
            }                                                               recommend adding a spawn egg to the equipment list. Unfortunately, right now
-                                                                           I can't figure out a clean way to make choice mob entries, so they'll have to remain fixed/
+                                                                           I can't figure out a clean way to make choice mob entries, so they'll have to remain fixed.
 
          {
            "type": "mob",                                               <- Here's an example of how you'd spawn a mob with NBT, in this case a llama with a blue carpet,
@@ -81,6 +82,12 @@ If you're a datapack or modpack maker, you can use this mod to create your own s
            "count": 1,
            "nbt": "{Tame:1b,Strength:5,ChestedHorse:1b,DecorItem:{id:\"minecraft:blue_carpet\",Count:1b}}"
          }
+
+
+         {                                                                 
+           "type": "command",                                               <- Here's an example of how you'd add a command that will run when a player chooses a class. In this case, it's a potion effect.
+            "command": "effect give PLAYER minecraft:strength 3600 0"          <- For commands that need the player's name, or that would normally run as @s, substitute 'PLAYER'.
+           }
       ]
     }
 
@@ -168,5 +175,11 @@ If you're a datapack or modpack maker, you can use this mod to create your own s
            "count": 1,
            "nbt": "{Strength:5,Tame:1,ChestedHorse:1,body_armor_item:{id:blue_carpet,count:1}}"
          }
+
+
+         {                                                                 
+           "type": "command",                                               <- Here's an example of how you'd add a command that will run when a player chooses a class. In this case, it's a potion effect.
+            "command": "effect give PLAYER minecraft:strength 3600 0"          <- For commands that need the player's name, or that would normally run as @s, substitute 'PLAYER'.
+           }
       ]
     }
