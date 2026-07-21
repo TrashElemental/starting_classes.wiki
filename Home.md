@@ -183,3 +183,13 @@ If you're a datapack or modpack maker, you can use this mod to create your own s
            }
       ]
     }
+
+## Disabling Classes
+If you wish to blacklist classes from being used, you can do that via datapack, by creating a file called 'disabled_classes.json' in your /data/starting_classes folder, and adding in the classes you wish to disable. It should look like this: 
+
+      {
+        "comment": "Add class IDs to the blacklist array to prevent them from loading. Pack makers can edit this file.",
+        "disabled_classes": [
+          "starting_classes:example_class_id" 
+        ]
+      }
