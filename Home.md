@@ -6,6 +6,15 @@ An in-game command, 'starting_classes_open_menu (player)' exists to allow manual
 ### Config
 This mod has a config option to set the health of any mobs you may start with as part of your starting class to a custom amount, and also to give them an infinite instance of the Regeneration I effect, if you'd like a trusty animal companion that will last throughout your game.
 
+This mod also has the option to disable a class after it has been selected a certain number of times. Whether this feature is active and how many times a class can be selected if it is is configurable.
+
+### Commands
+By typing /starting_classes_open_menu (player), you can manually open the class menu for a player.
+
+By typing /starting_classes_enable/disable_class "(class id)", you can enable or disable a specific class. Remember the quotes!
+
+By typing /starting_classes_clear_blacklist, you can enable all disabled classes.
+
 ## Create Your Own Classes
 If you're a datapack or modpack maker, you can use this mod to create your own starting classes. Classes will need to be in starting_classes/classes. If you'd like to have a class only be available if a specific mod is loaded, you can add it to starting_classes/classes/compat/<that mod's id>, and it will then only load if the specified mod is also loaded.
 
