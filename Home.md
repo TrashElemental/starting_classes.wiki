@@ -207,16 +207,16 @@ If you're a datapack or modpack maker, you can use this mod to create your own s
             "command": "effect give PLAYER minecraft:strength 3600 0"          <- For commands that need the player's name, or that would normally run as @s, substitute 'PLAYER'.
            }
 
-  {
-        "type": "attribute",                                                <- Here's an example of how you'd add an attribute modifier that will be permanently applied to the player.
-        "bonus": {
-           "attribute": "minecraft:generic.max_health",
-          "amount": 4.0,
-          "operation": "add_value"                                          <- You can use 'add_value', 'multiply_base', or 'multiply_total'.
-        }
-      }
-      ]
-    }
+        {
+              "type": "attribute",                                                <- Here's an example of how you'd add an attribute modifier that will be permanently applied to the player.
+              "bonus": {
+                 "attribute": "minecraft:generic.max_health",
+                "amount": 4.0,
+                "operation": "add_value"                                          <- You can use 'add_value', 'multiply_base', or 'multiply_total'.
+              }
+            }
+            ]
+          }
 
 ## Disabling Classes
 If you wish to blacklist classes from being used, you can do that via datapack, by creating a file called 'disabled_classes.json' in your /data/starting_classes folder, and adding in the classes you wish to disable. It should look like this: 
