@@ -1,6 +1,13 @@
 
 This mod adds a new Starting Class system to the game inspired by the Soulsborne series, allowing players to start with a loadout of equipment and potentially even starting pets from a list of selectable classes. This mod is meant to be highly data-driven, with modpack and datapack makers able to make their own classes.
 
+Starting Classes supports the following types of 'equipment entries' that will be added to the player or run when a player chooses a class:
+* Items
+* 'Choice' items between two or more selections
+* Mobs (which will be automatically tamed if they extend TamableAnimal)
+* Attribute Modifiers
+* Server Commands
+
 An in-game command, 'starting_classes_open_menu (player)' exists to allow manual (re)opening of the class menu.
 
 ### Config
@@ -97,6 +104,15 @@ If you're a datapack or modpack maker, you can use this mod to create your own s
            "type": "command",                                               <- Here's an example of how you'd add a command that will run when a player chooses a class. In this case, it's a potion effect.
             "command": "effect give PLAYER minecraft:strength 3600 0"          <- For commands that need the player's name, or that would normally run as @s, substitute 'PLAYER'.
            }
+
+      {
+        "type": "attribute",                                                <- Here's an example of how you'd add an attribute modifier that will be permanently applied to the player.
+        "bonus": {
+           "attribute": "minecraft:generic.max_health",
+          "amount": 4.0,
+          "operation": "add_value"                                          <- You can use 'add_value', 'multiply_base', or 'multiply_total'.
+        }
+      }
       ]
     }
 
