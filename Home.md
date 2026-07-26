@@ -1,6 +1,8 @@
 
 This mod adds a new Starting Class system to the game inspired by the Soulsborne series, allowing players to start with a loadout of equipment and potentially even starting pets from a list of selectable classes. This mod is meant to be highly data-driven, with modpack and datapack makers able to make their own classes.
 
+[Check here for the code on the classes added by this mod.](https://github.com/TrashElemental/starting_classes/tree/master/src/main/resources/data/starting_classes/classes)
+
 Starting Classes supports the following types of 'equipment entries' that will be added to the player or run when a player chooses a class:
 * Items
 * 'Choice' items between two or more selections
